@@ -1,6 +1,0 @@
-name: iac-network
-description: Reference network on LocalStack
-runtime:
-  name: python
-  options:
-    virtualenv: ../.venv
