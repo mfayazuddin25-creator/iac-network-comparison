@@ -1,0 +1,40 @@
+{
+  "edition": "pro",
+  "version": "2026.11.2"
+}
+============================================================================
+  WARNING: 'awslocal' is deprecated. Use 'lstk aws' instead.
+============================================================================
+
+  'awslocal' no longer receives updates.
+
+  Get started with 'lstk', the new LocalStack CLI:
+  https://docs.localstack.cloud/aws/developer-tools/running-localstack/lstk/
+
+  Switch your scripts and CI workflows to 'lstk aws':
+  https://docs.localstack.cloud/aws/developer-tools/running-localstack/lstk/migration/#infrastructure-as-code
+
+============================================================================
+
+Continuing with 'awslocal'...
+
+aws-cli/1.46.3 Python/3.12.3 Linux/5.15.167.4-microsoft-standard-WSL2 botocore/1.44.19
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.04.2 LTS
+Release:	24.04
+Codename:	noble
+Model name:                           13th Gen Intel(R) Core(TM) i7-1355U
+Mem:           7.6Gi       1.4Gi       5.5Gi       3.6Mi       988Mi       6.2Gi
+Docker version 27.5.1, build 27.5.1-0ubuntu3~24.04.2
+Python 3.12.3
+Terraform v1.17.3
+OpenTofu v1.13.11
+ansible [core 2.21.7]
+amazon.aws                               11.5.1 
+v3.279.0
+pulumi                                   3.279.0
+pulumi_aws                               7.55.0
+v3.279.0
+pulumi                                   3.279.0
+pulumi_aws                               7.55.0
+3.11.2
