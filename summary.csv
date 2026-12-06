@@ -1,0 +1,5 @@
+tool,n,apply_mean,apply_min,apply_max,apply_sd,destroy_mean,destroy_min,destroy_max,destroy_sd
+terraform,5,8.73,6.90,12.22,2.32,9.78,8.23,12.99,1.97
+opentofu,5,8.45,6.83,11.64,2.25,10.16,8.06,13.25,2.24
+ansible,5,9.46,8.53,10.92,1.17,6.59,5.74,8.93,1.32
+pulumi,5,5.74,3.94,7.92,1.75,3.61,2.17,4.91,1.13

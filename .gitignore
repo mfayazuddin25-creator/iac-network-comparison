@@ -1,0 +1,14 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.pyc
+.terraform/
+.pulumi/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.env
+.env.*
+*.log
+results/logs/
+*:Zone.Identifier
