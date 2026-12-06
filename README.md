@@ -74,7 +74,7 @@ Use a dedicated disposable LocalStack environment only. The benchmark restarts t
 | Ansible | 9.46 | 6.59 |
 | Pulumi | 5.74 | 3.61 |
 
-![Deployment time chart](results/deployment_times.png)
+![Deployment time chart](deployment_times.png)
 
 The measurements come from a local emulator and describe relative behaviour in this experimental environment, not production AWS performance. Ansible uses AWS CLI commands for route table operations because its native route table module encountered an emulator compatibility issue.
 
